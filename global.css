@@ -1,0 +1,15 @@
+:root {
+    --color-blue-primary: #0181f5;
+    --color-blue-secondary: #5DB2FF;
+    --color-lightblue: #83c4ff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+}
