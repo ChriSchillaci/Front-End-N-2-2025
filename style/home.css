@@ -96,42 +96,115 @@
 }
 
 .services {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .services__box {
-    color: white;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    padding: 20px 10px;
-    background-color: var(--color-lightblue);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px 10px;
+  background-color: var(--color-lightblue);
 }
 
 .services__box:nth-child(2) {
-    background-color: var(--color-blue-secondary);
+  background-color: var(--color-blue-secondary);
 }
 
 .services__box__title {
-    font-size: 28px;
+  font-size: 28px;
 }
 
 .services__box__text {
-    line-height: 25px;
+  line-height: 25px;
 }
 
 .services__box__btn {
-    cursor: pointer;
-    font-size: 16px;
-    padding: 8px 15px;
-    background-color: var(--color-lightblue);
-    border: 1px solid white;
-    border-radius: 4px;
-    color: inherit;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 8px 15px;
+  background-color: var(--color-lightblue);
+  border: 1px solid white;
+  border-radius: 4px;
+  color: inherit;
+  transition: all 0.2s linear;
+}
+
+.services__box:nth-child(2) .services__box__btn:hover,
+.services__box__btn:hover {
+  background-color: white;
+  color: var(--color-blue-primary);
 }
 
 .services__box:nth-child(2) .services__box__btn {
+  background-color: var(--color-blue-secondary);
+}
+
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-inline: 10px;
+}
+
+.welcome-container__img {
+  margin-top: 40px;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.welcome-container__wrapper__subtitle {
+  position: relative;
+  font-size: 18px;
+  margin-bottom: 40px;
+  width: fit-content;
+}
+
+.welcome-container__wrapper__title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.welcome-container__wrapper__text {
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.welcome-container__wrapper__list {
+    margin-block: 20px;
+    list-style-position: inside;
+    list-style-image: url("../images/checkmark.png");
+}
+
+.welcome-container__wrapper__list li {
+    margin-block: 10px;
+}
+
+.welcome-container__wrapper__subtitle::before {
+  position: absolute;
+  bottom: -5px;
+  content: "";
+  height: 2px;
+  width: 30%;
+  background-color: var(--color-blue-secondary);
+}
+
+.welcome-container__wrapper__btn {
+    cursor: pointer;
+    color: var(--color-blue-secondary);
+    background-color: white;
+    border: 1px solid var(--color-blue-secondary);
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: all 0.2s linear;
+}
+
+.welcome-container__wrapper__btn:hover {
     background-color: var(--color-blue-secondary);
+    color: white;
 }
